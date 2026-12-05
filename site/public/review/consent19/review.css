@@ -1,0 +1,1 @@
+section{margin:0 0 2.5rem}.captures{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}figure{margin:0;padding:1rem;background:var(--paper);border:1px solid var(--line);border-radius:20px}figure img{max-height:620px;width:auto;margin:auto}figcaption{margin-top:1rem;font-size:.95rem}code{overflow-wrap:anywhere}.page-head p{max-width:75ch}
