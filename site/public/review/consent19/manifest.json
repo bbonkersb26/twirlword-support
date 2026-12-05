@@ -23,7 +23,7 @@
   "diagnosticBundleId": "com.brianbaker.wordturn.adtest",
   "diagnosticOverlayLabelNote": "Some original frames show Test ads \u00b7 Build 16, an inherited diagnostic overlay label. It does not identify the compiled build. The native compilation job checks CFBundleVersion 19 before emitting compiled-app.json; compilation, transport and staging records bind the runtime source shown here.",
   "scope": "Actual iOS Simulator screenshots; forced EEA privacy geography; official Google test inventory. Not physical-device or production-ad-fill evidence.",
-  "imageProcessing": "None. Original PNG bytes and filenames are preserved within their case directories.",
+  "imageProcessing": "Source PNG pixels and filenames are unchanged; no cropping, editing or compositing. Hosting may losslessly re-encode PNG files and remove metadata, so served-byte hashes can differ without changing pixels or dimensions.",
   "rootVisualReviewStillRequired": true,
   "cases": [
     {
@@ -274,5 +274,6 @@
         }
       ]
     }
-  ]
+  ],
+  "hashScope": "sha256 and bytes identify original source PNG files, not hosting-reencoded responses."
 }
